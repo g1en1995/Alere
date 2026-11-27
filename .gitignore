@@ -1,0 +1,23 @@
+# --- Secrets (API keys, Wi-Fi passwords) ---
+.env
+.env.*
+
+# --- Python / uv ---
+__pycache__/
+*.pyc
+.venv/
+
+# --- ESP-IDF build output ---
+build/
+sdkconfig.old
+managed_components/
+
+# --- Vendor reference repo (Waveshare demos, ~2GB, has its own git history) ---
+firmware/ESP32-S3-Touch-AMOLED-1.8/
+
+# --- Machine-specific editor / installer config ---
+/.vscode/
+eim_config.toml
+
+# --- macOS ---
+.DS_Store
